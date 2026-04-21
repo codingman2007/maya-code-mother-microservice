@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding" defaultCharsetForPropertiesFiles="UTF-8">
+    <file url="file://$PROJECT_DIR$/maya-code-mother-ai/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maya-code-mother-ai/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maya-code-mother-app/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maya-code-mother-app/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maya-code-mother-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maya-code-mother-client/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maya-code-mother-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maya-code-mother-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maya-code-mother-model/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maya-code-mother-model/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maya-code-mother-screenshot/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maya-code-mother-screenshot/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maya-code-mother-user/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maya-code-mother-user/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/yu-ai-code-app/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/yu-ai-code-app/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/yu-ai-code-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/yu-ai-code-client/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/yu-ai-code-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/yu-ai-code-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/yu-ai-code-model/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/yu-ai-code-model/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/yu-ai-code-user/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/yu-ai-code-user/src/main/resources" charset="UTF-8" />
+    <file url="PROJECT" charset="UTF-8" />
+  </component>
+</project>
