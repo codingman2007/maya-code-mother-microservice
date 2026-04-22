@@ -25,7 +25,7 @@ public interface InnerUserService {
 
     User getById(Serializable id);
 
-    UserVO getUserVO(User user);
+    UserVO getUserVo(User user);
 
     // 静态方法，避免跨服务调用
     static User getLoginUser(HttpServletRequest request) {
