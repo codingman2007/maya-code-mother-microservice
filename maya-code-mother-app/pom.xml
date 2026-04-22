@@ -64,7 +64,6 @@
             <artifactId>maya-code-mother-common</artifactId>
             <version>1.0-SNAPSHOT</version>
         </dependency>
-
         <dependency>
             <groupId>com.ai</groupId>
             <artifactId>maya-code-mother-model</artifactId>
