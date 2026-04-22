@@ -15,7 +15,7 @@ spring:
   # redis
   data:
     redis:
-      host: localhost
+      host: 192.168.56.10
       port: 6379
       database: 0
       password:
@@ -30,6 +30,18 @@ server:
     session:
       cookie:
         max-age: 2592000
+# Dubbo
+dubbo:
+  registry:
+    address: nacos://127.0.0.1:8848?username=nacos&password=nacos
+    register-mode: instance
+  protocol:
+    name: tri
+    port: 50053
+  consumer:
+    timeout: 120000
+  provider:
+    timeout: 120000
 # AI 做示例，真实配置放在application-local.yml中
 #langchain4j:
 #  open-ai:
@@ -69,7 +81,7 @@ server:
 springdoc:
   group-configs:
     - group: 'default'
-      packages-to-scan: com.ai.mayacodemother.controller
+      packages-to-scan: com.ai.mayaaicodeai.controller
 # knife4j
 knife4j:
   enable: true

@@ -6,13 +6,11 @@ import com.ai.mayaaicodecommon.exception.BusinessException;
 import com.ai.mayaaicodecommon.exception.ErrorCode;
 import com.ai.mayaaicodemodel.model.entity.User;
 import com.ai.mayaaicodemodel.model.enums.UserRoleEnums;
-import jakarta.annotation.Resource;
 import jakarta.servlet.http.HttpServletRequest;
 import lombok.extern.slf4j.Slf4j;
 import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.Around;
 import org.aspectj.lang.annotation.Aspect;
-import org.springframework.context.annotation.Lazy;
 import org.springframework.stereotype.Component;
 import org.springframework.web.context.request.RequestAttributes;
 import org.springframework.web.context.request.RequestContextHolder;
@@ -28,11 +26,6 @@ import org.springframework.web.context.request.ServletRequestAttributes;
 @Component
 @Slf4j
 public class AuthInterceptor {
-
-    @Resource
-    @Lazy
-    private InnerUserService userService;
-
 
     /**
      * 环绕通知方法，用于处理带有@AuthCheck注解的方法

@@ -6,16 +6,18 @@ import cn.hutool.core.util.RandomUtil;
 import cn.hutool.core.util.StrUtil;
 import com.ai.mayaaicodeai.ai.AiCodeGenTypeRoutingService;
 import com.ai.mayaaicodeai.ai.AiCodeGenTypeRoutingServiceFactory;
-import com.ai.mayaaicodeclient.innerservice.InnerScreenshotService;
-import com.ai.mayaaicodeclient.innerservice.InnerUserService;
-import com.ai.mayaaicodecommon.constant.AppConstant;
 import com.ai.mayaaicodeai.core.AiCodeGeneratorFacade;
 import com.ai.mayaaicodeai.core.builder.VueProjectBuilder;
 import com.ai.mayaaicodeai.core.handler.StreamHandlerExecutor;
+import com.ai.mayaaicodeai.mapper.AppMapper;
+import com.ai.mayaaicodeai.service.AppService;
+import com.ai.mayaaicodeai.service.ChatHistoryService;
+import com.ai.mayaaicodeclient.innerservice.InnerScreenshotService;
+import com.ai.mayaaicodeclient.innerservice.InnerUserService;
+import com.ai.mayaaicodecommon.constant.AppConstant;
 import com.ai.mayaaicodecommon.exception.BusinessException;
 import com.ai.mayaaicodecommon.exception.ErrorCode;
 import com.ai.mayaaicodecommon.exception.ThrowUtils;
-import com.ai.mayaaicodeai.mapper.AppMapper;
 import com.ai.mayaaicodemodel.model.dto.app.AppAddRequest;
 import com.ai.mayaaicodemodel.model.dto.app.AppQueryRequest;
 import com.ai.mayaaicodemodel.model.entity.App;
@@ -23,16 +25,14 @@ import com.ai.mayaaicodemodel.model.entity.User;
 import com.ai.mayaaicodemodel.model.enums.CodeGenTypeEnum;
 import com.ai.mayaaicodemodel.model.vo.AppVO;
 import com.ai.mayaaicodemodel.model.vo.UserVO;
-import com.ai.mayaaicodeai.service.AppService;
-import com.ai.mayaaicodeai.service.ChatHistoryService;
 import com.mybatisflex.core.paginate.Page;
 import com.mybatisflex.core.query.QueryWrapper;
 import com.mybatisflex.spring.service.impl.ServiceImpl;
 import jakarta.annotation.Resource;
 import jakarta.servlet.http.HttpServletRequest;
 import lombok.extern.slf4j.Slf4j;
+import org.apache.dubbo.config.annotation.DubboReference;
 import org.springframework.beans.BeanUtils;
-import org.springframework.context.annotation.Lazy;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import reactor.core.publisher.Flux;
@@ -55,8 +55,7 @@ import java.util.stream.Collectors;
 @Slf4j
 public class AppServiceImpl extends ServiceImpl<AppMapper, App> implements AppService {
 
-    @Resource
-    @Lazy
+    @DubboReference
     private InnerUserService userService;
 
     @Resource
@@ -71,8 +70,7 @@ public class AppServiceImpl extends ServiceImpl<AppMapper, App> implements AppSe
     @Resource
     private VueProjectBuilder vueProjectBuilder;
 
-    @Resource
-    @Lazy
+    @DubboReference
     private InnerScreenshotService screenshotService;
 
     @Resource

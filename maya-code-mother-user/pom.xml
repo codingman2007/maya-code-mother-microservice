@@ -18,6 +18,15 @@
     </properties>
 
     <dependencies>
+        <!-- Dubbo -->
+        <dependency>
+            <groupId>org.apache.dubbo</groupId>
+            <artifactId>dubbo-spring-boot-starter</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.dubbo</groupId>
+            <artifactId>dubbo-nacos-spring-boot-starter</artifactId>
+        </dependency>
         <!-- Spring Session + Redis -->
         <dependency>
             <groupId>org.springframework.session</groupId>
@@ -54,10 +63,14 @@
             <artifactId>maya-code-mother-common</artifactId>
             <version>1.0-SNAPSHOT</version>
         </dependency>
-
         <dependency>
             <groupId>com.ai</groupId>
             <artifactId>maya-code-mother-model</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
+        <dependency>
+            <groupId>com.ai</groupId>
+            <artifactId>maya-code-mother-client</artifactId>
             <version>1.0-SNAPSHOT</version>
         </dependency>
     </dependencies>

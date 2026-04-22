@@ -1,5 +1,6 @@
 package com.ai.mayaaicodeuser;
 
+import org.apache.dubbo.config.spring.context.annotation.EnableDubbo;
 import org.mybatis.spring.annotation.MapperScan;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -11,7 +12,10 @@ import org.springframework.context.annotation.ComponentScan;
  * @className MaYaCodeMotherUserApplication
  * @since 1.0
  */
-@SpringBootApplication
+@SpringBootApplication(scanBasePackages = {
+        "com.ai"
+})
+@EnableDubbo
 @MapperScan("com.ai.mayaaicodeuser.mapper")
 @ComponentScan("com.ai")
 //@EnableDubbo
